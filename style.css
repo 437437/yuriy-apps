@@ -1,0 +1,21 @@
+/* YURIY のアプリのサポート（静的なページ。外部の読み込み・Cookie・解析なし） */
+:root { --bg: #f6efe2; --panel: #fffaf1; --text: #2e2018; --muted: #6f5a48; --frame: #3b2614; --accent: #6b3ba3; --todo-bg: #fff2c8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1c1612; --panel: #2a211b; --text: #f1e7da; --muted: #c6b39f; --frame: #8a6a4e; --accent: #c8a8e8; --todo-bg: #4a3b12; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif; line-height: 1.85; }
+main { max-width: 760px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 48px max(16px, env(safe-area-inset-left)); }
+header { margin-bottom: 20px; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 8px 0 4px; }
+.sub { color: var(--muted); margin: 0; }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--frame); }
+h3 { font-size: 1.02rem; margin: 20px 0 4px; }
+section, .card { background: var(--panel); border: 2px solid var(--frame); padding: 4px 18px 14px; margin: 16px 0; }
+ul, ol { padding-left: 1.3em; }
+a { color: var(--accent); }
+.todo { background: var(--todo-bg); padding: 0 4px; font-weight: 700; }
+.muted { color: var(--muted); font-size: .92rem; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: .95rem; }
+footer { margin-top: 40px; color: var(--muted); font-size: .88rem; }
+.appicon { width: 96px; height: 96px; border-radius: 22px; image-rendering: pixelated; display: block; margin: 4px 0 8px; }
+.apps { list-style: none; padding: 0; } .apps li { display: flex; gap: 14px; align-items: center; background: var(--panel); border: 2px solid var(--frame); padding: 12px; margin: 12px 0; } .apps .appicon { width: 64px; height: 64px; border-radius: 14px; margin: 0; }
