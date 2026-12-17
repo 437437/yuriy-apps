@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Silhouette Closet（シルエットクローゼット） サポート</title>
+<meta name="description" content="Silhouette Closet（シルエットクローゼット）のサポートページ。遊び方・音が聞こえないとき・よくある質問・保存されるデータ・お問い合わせ。">
+<!-- 掲載用（案・未公開）。yuriy-apps に置くときは、このファイルを silhouette-closet/index.html にし、privacy.html の「support.html」へのリンクを「index.html」に直す。
+     style 要素は yuriy-apps の共通 style.css と同じ見た目の写し（<link rel="stylesheet" href="../style.css"> に戻してもよい）。.todo の所は公開前に書き換える。 -->
+<style>
+:root { --bg: #f6efe2; --panel: #fffaf1; --text: #2e2018; --muted: #6f5a48; --frame: #3b2614; --accent: #6b3ba3; --todo-bg: #fff2c8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1c1612; --panel: #2a211b; --text: #f1e7da; --muted: #c6b39f; --frame: #8a6a4e; --accent: #c8a8e8; --todo-bg: #4a3b12; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif; line-height: 1.85; }
+main { max-width: 760px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 48px max(16px, env(safe-area-inset-left)); }
+header { margin-bottom: 20px; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 8px 0 4px; }
+.sub { color: var(--muted); margin: 0; }
+h3 { font-size: 1.02rem; margin: 20px 0 4px; }
+section, .card { background: var(--panel); border: 2px solid var(--frame); padding: 4px 18px 14px; margin: 16px 0; }
+.appicon { width: 96px; height: 96px; border-radius: 22px; display: block; margin: 4px 0 8px; }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--frame); }
+ul, ol { padding-left: 1.3em; }
+a { color: var(--accent); }
+.todo { background: var(--todo-bg); padding: 0 4px; font-weight: 700; }
+.muted { color: var(--muted); font-size: .92rem; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: .95rem; }
+footer { margin-top: 40px; color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img class="appicon" src="icon.png" alt="シルエットクローゼットのアイコン" width="96" height="96">
+  <p class="sub">Silhouette Closet（シルエットクローゼット）</p>
+  <h1>サポート</h1>
+  <p class="sub">ファッションデザイン＆コーディネート</p>
+  <p class="sub">バージョン 1.0 を近日公開予定です。</p>
+  <nav><a href="#about">このアプリについて</a><a href="#howto">遊び方</a><a href="#sound">音が聞こえないとき</a><a href="#faq">よくある質問</a><a href="#device">対応端末</a><a href="#history">アップデート履歴</a><a href="#data">保存されるデータ</a><a href="#author">作者について</a><a href="#contact">お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</header>
+
+<h2 id="about">シルエットクローゼットについて</h2>
+<p>シルエットクローゼットは、小さなスタイリングサロンを舞台に、服そのものをデザインして着こなしを仕立てるゲームです。襟、袖、丈、生地、柄、色をひとつずつ選んで、服を形から作ります。お店には、好みも過ごし方もさまざまな 25 人のお客様が訪れます。</p>
+<p>総合点や時間制限はありません。作った服は記念写真といっしょに制作履歴に残り、いつでも見返せます。</p>
+
+<h2 id="howto">遊び方</h2>
+<h3>はじめて起動したとき</h3>
+<p>タイトル画面の「はじめる」を押すと、アトリエに入ります。画面ごとに、はじめは短い案内が出ます。案内は「設定」の「短い案内をもう一度出す」で、もう一度表示できます。</p>
+<h3>お客様の依頼に応える</h3>
+<p>アトリエの「お客様の依頼」で「お客様を迎える」を押すと、お客様が依頼を持って来店します。「服を作る」で制作の画面に移り、服の種類・形・生地・柄・色を選ぶと、すぐに絵が変わります。「提案」を押すと、正面と背面を見て確かめる画面が出ます。条件を満たしていなくても提案できます。お客様の反応を見たあと、「直してもう一度」提案することもできます。</p>
+<p>提案のあとは「記念撮影へ」進み、ポーズと背景を選んで記念写真を撮ると、作品が完成します。撮る前にアプリを閉じても、次に開いたときに続きから撮れます。</p>
+<h3>二人の依頼（ペアコーディネート）</h3>
+<p>ときどき、二人のお客様がいっしょに来店します。二人の服を並べて考え、二人いっしょに記念写真を撮ります。</p>
+<h3>自由に作る・マネキン</h3>
+<p>「自由に作る」では、依頼なしで、好きな人に好きな服を作れます。木のマネキンに着せることもできます。「完成」を押すと記念撮影に進み、撮ると作品が完成します。</p>
+<h3>ヘアメイク・小物</h3>
+<p>制作の画面の「ヘアメイク」で、その作品だけのヘアアレンジ・髪飾り・メイク・伊達メガネを選べます。お客様のいつもの髪型や顔は変わりません。「小物」では帽子・アクセサリーなどを合わせられます。</p>
+<h3>記念写真</h3>
+<p>記念写真の背景は「店」「植物」「クラシック」「モダン」の 4 つから選べます。ポーズ・表情・構図も選べます。記念写真はゲームの中の記録で、アプリの中に保存されます。端末の写真には自動では保存されません。完成の前なら「撮り直す」で撮り直せます。制作履歴から、あとで新しく撮ることはできません。</p>
+<h3>制作履歴</h3>
+<p>作った服は制作履歴に残ります。お気に入り（★）・名前・メモを付けたり、お店の中で眺めたり、同じ服から作り直したり、次のお客様に使ったりできます。</p>
+<h3>画像を保存・共有</h3>
+<p>作品や記念写真は「画像を保存・共有」で画像にして、端末の共有の画面から写真やファイルに保存したり、ほかのアプリに送ったりできます。</p>
+<h3>手引き</h3>
+<p>アトリエの「手引き」で、遊び方や服の言葉を、絵といっしょに見られます。</p>
+
+<h2 id="sound">音が聞こえないときは</h2>
+<ul>
+  <li>端末の音量が小さくなっていないかを確かめてください。</li>
+  <li>端末が消音（マナーモード）のときは、BGM と効果音は鳴りません。</li>
+  <li>アプリの「設定」で、BGM・効果音がオンになっているか、音量が小さくなっていないかを確かめてください。</li>
+  <li>Bluetooth のイヤホンやスピーカーに音が出ていないかを確かめてください。</li>
+  <li>本アプリは、バックグラウンドでは音を鳴らしません。</li>
+  <li>それでも聞こえないときは、アプリを一度終了して開き直してください。</li>
+</ul>
+
+<h2 id="offline">オフラインでの利用</h2>
+<p>必要なデータはすべてアプリの中に入っています。インターネットにつながっていなくても遊べます。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>アプリ内課金や広告はありますか？</h3>
+<p>ありません。一度購入すると、すべての機能を使えます。</p>
+<h3>機種変更のとき、制作履歴は引き継げますか？</h3>
+<p>現在、機種変更のときの引き継ぎには対応していません。制作履歴・記念写真・提案の記録・設定は、お使いの端末の中にだけ保存されます。本アプリは、これらのデータを iCloud バックアップやパソコンへのバックアップの対象から外す設定にしているため、バックアップから新しい端末に復元しても、引き継がれません。</p>
+<h3>アプリを削除すると、制作履歴はどうなりますか？</h3>
+<p>アプリを削除すると、制作履歴・記念写真などの保存されたデータ（控えを含む）もすべて消えます。元に戻すことはできません。</p>
+<h3>最初からやり直したいです</h3>
+<p>「設定」の「最初からやり直す」で、制作履歴・記念写真・接客の記録・作りかけの服を、はじめの状態に戻せます。やり直す前の記録は控えとして端末に残り、同じ画面の「この控えに戻す」で戻せます。控えは「消す」で消せます。音などの設定は変わりません。</p>
+<h3>画像を写真に保存できません</h3>
+<p>「画像を保存・共有」を押したあとに表示される共有の画面で「画像を保存」を選んでください。写真への追加を許可しなかった場合は、端末の「設定」→「シルエットクローゼット」→「写真」で変えられます。本アプリが写真を読むことはありません。</p>
+<h3>文字を大きくしたい</h3>
+<p>端末の「設定」→「アクセシビリティ」→「画面表示とテキストサイズ」→「さらに大きな文字」の設定に合わせて、文字が大きくなります（画面に収まるよう、大きくなる幅には上限があります）。</p>
+<h3>返金してほしい</h3>
+<p>購入と返金は Apple が扱っています。<a href="https://reportaproblem.apple.com" rel="noopener">https://reportaproblem.apple.com</a> からお手続きください。</p>
+
+<h2 id="device">対応端末・対応 OS</h2>
+<ul>
+  <li>iPhone・iPad（縦・横のどちらの向きにも対応）</li>
+  <li>iOS・iPadOS 16.4 以降</li>
+  <li>日本語のみ</li>
+</ul>
+
+<h2 id="history">アップデート履歴</h2>
+<div class="card" id="v10">
+<h3>バージョン 1.0.0（近日公開予定）</h3>
+<p>最初のバージョンです。</p>
+</div>
+
+<h2 id="data">保存されるデータ</h2>
+<p>制作履歴・記念写真・提案の記録・設定は、お使いの端末の中にだけ保存されます。アカウントの登録はありません。iCloud バックアップやパソコンへのバックアップの対象から外す設定にしており、現在、機種変更のときの引き継ぎには対応していません。アプリを削除すると、保存されたデータ（控えを含む）もすべて消えます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2 id="author">作者について</h2>
+<p>開発・制作：YURIY</p>
+<p>個人開発や音楽制作など、さまざまなものづくりをしています。作者の活動は、X・note・YouTube からご覧いただけます。</p>
+<ul>
+  <li>X：<a href="https://x.com/yuriy_studio" rel="noopener">https://x.com/yuriy_studio</a></li>
+  <li>note：<a href="https://note.com/yuriy_studio" rel="noopener">https://note.com/yuriy_studio</a></li>
+  <li>YouTube：<a href="https://www.youtube.com/@yuriy_studio" rel="noopener">https://www.youtube.com/@yuriy_studio</a></li>
+</ul>
+
+<h2 id="contact">不具合のご報告・お問い合わせ</h2>
+<p>不具合を見つけたときは、次の内容を添えてご連絡いただけると助かります。</p>
+<ul>
+  <li>お使いの端末（例：iPhone 15）と iOS のバージョン</li>
+  <li>アプリのバージョン（アプリの「設定」のいちばん下、または App Store のページで確認できます）</li>
+  <li>起きたこと・そのときの画面（お客様の依頼・自由に作る・記念撮影・制作履歴など）</li>
+</ul>
+<p>お問い合わせ先（メール）：<a href="mailto:yuriystudio2000@gmail.com">yuriystudio2000@gmail.com</a></p>
+<p class="muted">お返事までにお時間をいただくことがあります。</p>
+
+<h2 id="credits">クレジット</h2>
+<p>ゲームデザイン・開発、キャラクターデザイン、グラフィック（ドット絵）、効果音、BGM（作曲）：YURIY</p>
+<p>お店を訪れるお客様は、すべて作者のオリジナルキャラクターです。人物・服・背景の絵と効果音は、このゲームのプログラムで作っています。</p>
+<p>このアプリは Expo・React Native・React などのオープンソースのソフトウェアを使っています。ライセンスの全文は、アプリの「設定」の「クレジット・プライバシー」から見られます。</p>
+
+<h2 id="price">料金</h2>
+<p>1,000 円（税込）の買い切りです。広告やアプリ内課金はありません。</p>
+
+<footer>
+  <p><a href="privacy.html">プライバシーポリシー</a></p>
+  <p>© 2026 YURIY</p>
+</footer>
+</main>
+</body>
+</html>
